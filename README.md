@@ -14,16 +14,18 @@ Here are some ideas to get you started:
 -->
 
 <h1 align="center">Hi 👋, I'm Leo</h1>
-<h3 align="center">I'm a developer from New Jersey currently in college!</h3>
+<h3 align="center">I'm a developer from New Jersey, currently in college!</h3>
 😄 Pronouns: He/Him
 
-🌱 I’m currently learning **C, React, and Swift.**
+🌱 I’m currently learning **C.**
 
 
 ## Current Projects 
+[OpenSMS](https://github.com/leo-mid/OpenSMS) is a free open-source messaging app for Android.
+
 [WhitelistDB](https://github.com/leo-mid/WhitelistDb) is a Minecraft Mod to use a single database for simplifying automatic whitelisting of players. Keeps track of bans across all servers as well!
 
-[Lion Social](https://github.com/leo-mid/LionScoail) is a simple social media website that has posts, chatrooms, and private messaging built with ruby on rails.
+[Lion Social](https://github.com/leo-mid/LionScoail) is a simple social media website that has posts, chatrooms, and private messaging built with Ruby on Rails.
 
 
 ## Connect with me:
