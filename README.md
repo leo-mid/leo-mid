@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 
 
 ## Connect with me:
-Email: [leo@lionnav.com](mailto:leo@lionnav.com)
+Email: [leo@leotechs.org](mailto:leo@leotechs.org)
 
 Disocrd: [diamondpine_](https://discord.com/users/1336428094784933979)
 
